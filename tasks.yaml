@@ -2,6 +2,7 @@
 # Historical taskboard/seed use; no live shared-task synchronization is verified.
 # status: todo | in_progress | blocked | done. dates: YYYY-MM-DD. progress: 0-100.
 project:
+  partition: personal
   name: demo_create
   title: DemoCreate — deterministic AV demo generation
   status: active
